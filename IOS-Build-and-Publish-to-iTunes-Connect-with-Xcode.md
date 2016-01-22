@@ -1,10 +1,10 @@
-### **With Credits to: riki82 (Riccardo Mattavelli) with helping to make this tutorial**
+# **With Credits to: riki82 (Riccardo Mattavelli) with helping to make this tutorial**
 
 ### If you are ready to publish your game to iTunes Connect, please follow this instruction.
 (You can test your game the same as always in Stencyl).
 
 If you are publish your game with Stencyl, you will get this error:<br/>
-![upload_error](http://www.byrobingames.com/stencyl/batch/wiki/upload error.png)
+![upload_error](http://www.byrobingames.com/stencyl/batch/wiki/upload_error.png)
 
 1- Publish to "iOS" in Stencyl<br/>
 ![Stencyl_Publish_IOS](http://www.byrobingames.com/stencyl/batch/wiki/Stencyl_Publish_IOS.png)<br/>
