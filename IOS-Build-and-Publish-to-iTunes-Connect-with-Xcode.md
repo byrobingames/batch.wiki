@@ -6,24 +6,35 @@ If you are publish your game with Stencyl, you will get this error:<br/>
 
 1- Publish to "iOS" in Stencyl<br/>
 ![Stencyl_Publish_IOS](http://www.byrobingames.com/stencyl/batch/wiki/Stencyl_Publish_IOS.png)<br/>
+
 2- Select Publish to AppStore<br/>
 ![Stencyl_Publish_IOS](http://www.byrobingames.com/stencyl/batch/wiki/publishappstore.png)<br/>
+
 3- Save .ipa to your Desktop, you can delete this later<br/>
+
 4- Now open Finder and open your game in Xcode: ../**YOUR_NAME**/stencylworks/games-generated/**YOUR_GAME**/Export/ios/**YOUR_GAME**.xcodeproj (double click on it)<br/>
+
 5- Delete Build Haxe by clicking your right mouse button<br/>
 ![delete_hax](http://www.byrobingames.com/stencyl/batch/wiki/delete_hax.png)<br/>
+
 6- Enable Push Notification in "Targets->YOUR_GAME->Capabilities"<br/>
+![Capabilities](http://www.byrobingames.com/stencyl/batch/wiki/Capabilities.png)<br/>
+![enablepushnotification](http://www.byrobingames.com/stencyl/batch/wiki/enablepushnotification.png)<br/>
+Capabilities.png
 7- Push Fix Issue at "Game Center"<br/>
+
 8- Build and Test your game on your Device.<br/>
+![buildandtest](http://www.byrobingames.com/stencyl/batch/wiki/buildandtest.png)<br/>
+
 9- If every thing works fine upload to App Store with Xcode or you can export .ipa and upload it with Application Loader<br/>
 
-Upload .ipa to App Store with Xcode<br/>
+## Upload .ipa to App Store with Xcode<br/>
 1- Create an archive of your app. Go to Product->Archive<br/>
 2- Validate the archive.<br/>
 3- Upload your app to iTunes Connect.<br/>
 4- Follow instructions
 
-Upload .ipa to App Store with Application Loader
+## Upload .ipa to App Store with Application Loader<br/>
 1- Create an archive of your app. Go to Product->Archive<br/>
 2- Validate the archive.<br/>
 3- Export <br/>
