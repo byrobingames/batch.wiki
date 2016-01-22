@@ -9,7 +9,9 @@ If you are publish your game with Stencyl, you will get this error:<br/>
 2- Select Publish to AppStore<br/>
 ![Stencyl_Publish_IOS](http://www.byrobingames.com/stencyl/batch/wiki/publishappstore.png)<br/>
 3- Save .ipa to your Desktop, you can delete this later<br/>
-4- Delete Build Haxe<br/>
+4- Now open Finder and open your game in Xcode: ../**YOUR_NAME**/stencylworks/games-generated/**YOUR_GAME**/Export/ios/**YOUR_GAME**.xcodeproj (double click on it)<br/>
+5- Delete Build Haxe by clicking your right mouse button<br/>
+![delete_hax](http://www.byrobingames.com/stencyl/batch/wiki/delete_hax.png)<br/>
 6- Enable Push Notification in "Targets->YOUR_GAME->Capabilities"<br/>
 7- Push Fix Issue at "Game Center"<br/>
 8- Build and Test your game on your Device.<br/>
