@@ -17,11 +17,11 @@ If you are publish your game with Stencyl, you will get this error:<br/>
 5- Delete Build Haxe by clicking your right mouse button<br/>
 ![delete_hax](http://www.byrobingames.com/stencyl/batch/wiki/delete_hax.png)<br/>
 
-6- Enable Push Notification in "Targets->YOUR_GAME->Capabilities"<br/>
+6- Go to: "Targets->**YOUR_GAME**->Capabilities"<br/>
 ![Capabilities](http://www.byrobingames.com/stencyl/batch/wiki/Capabilities.png)<br/>
+
+7- Enable Push Notification and Push Fix Issue button in **"Game Center" **section<br/>
 ![enablepushnotification](http://www.byrobingames.com/stencyl/batch/wiki/enablepushnotification.png)<br/>
-Capabilities.png
-7- Push Fix Issue at "Game Center"<br/>
 
 8- Build and Test your game on your Device.<br/>
 ![buildandtest](http://www.byrobingames.com/stencyl/batch/wiki/buildandtest.png)<br/>
