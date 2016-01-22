@@ -2,4 +2,4 @@
 (You can test your game the same as always in Stencyl).
 
 If you are publish your game with Stencyl, you will get this error:</br>
-![loaderror](http://www.byrobingames.com/stencyl/batch/wiki/load_error.png)
+![loaderror](http://www.byrobingames.com/stencyl/batch/wiki/upload_error.png)
