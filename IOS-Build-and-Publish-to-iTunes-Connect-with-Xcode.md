@@ -31,15 +31,24 @@ If you are publish your game with Stencyl, you will get this error:<br/>
 ## Upload .ipa to App Store with Xcode<br/>
 1- Create an archive of your app. Go to Product->Archive<br/>
 ![archive](http://www.byrobingames.com/stencyl/batch/wiki/archive.png)<br/>
+
 2- Validate the archive.<br/>
+![validate-export](http://www.byrobingames.com/stencyl/batch/wiki/validate-export.png)<br/>
+
 3- Upload your app to iTunes Connect.<br/>
+
 4- Follow instructions
 
 ## Upload .ipa to App Store with Application Loader<br/>
 1- Create an archive of your app. Go to Product->Archive<br/>
 ![archive](http://www.byrobingames.com/stencyl/batch/wiki/archive.png)<br/>
+
 2- Validate the archive.<br/>
+![validate-export](http://www.byrobingames.com/stencyl/batch/wiki/validate-export.png)<br/>
 3- Export: Save for iOS App Store Deployment (Follow instruction)<br/>
-.ipa will save on your Desktop.
+.ipa will save on your Desktop.<br/>
+![SaveforIOS](http://www.byrobingames.com/stencyl/batch/wiki/SaveforIOS.png)<br/>
+
 4- Open Application Loader
+
 5- Do what you alway's do to upload your .ipa
