@@ -20,7 +20,7 @@ If you are publish your game with Stencyl, you will get this error:<br/>
 6- Go to: "Targets->**YOUR_GAME**->Capabilities"<br/>
 ![Capabilities](http://www.byrobingames.com/stencyl/batch/wiki/Capabilities.png)<br/>
 
-7- Enable Push Notification and Push Fix Issue button in **"Game Center" **section<br/>
+7- Enable Push Notification and Push Fix Issue button in **"Game Center"** section<br/>
 ![enablepushnotification](http://www.byrobingames.com/stencyl/batch/wiki/enablepushnotification.png)<br/>
 
 8- Build and Test your game on your Device.<br/>
