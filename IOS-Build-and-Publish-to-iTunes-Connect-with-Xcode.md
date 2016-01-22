@@ -10,7 +10,7 @@ If you are publish your game with Stencyl, you will get this error:<br/>
 2- Select Publish to AppStore<br/>
 ![Stencyl_Publish_IOS](http://www.byrobingames.com/stencyl/batch/wiki/publishappstore.png)<br/>
 
-3- Save .ipa to your Desktop, you can delete this later<br/>
+3- Save .ipa to, after saving delete it.<br/>
 
 4- Now open Finder and open your game in Xcode: ../**YOUR_NAME**/stencylworks/games-generated/**YOUR_GAME**/Export/ios/**YOUR_GAME**.xcodeproj (double click on it)<br/>
 
