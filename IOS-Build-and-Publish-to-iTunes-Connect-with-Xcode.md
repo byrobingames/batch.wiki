@@ -1,3 +1,5 @@
+### **With Credits to: riki82 (Riccardo Mattavelli) with helping to make this tutorial**
+
 ### If you are ready to publish your game to iTunes Connect, please follow this instruction.
 (You can test your game the same as always in Stencyl).
 
