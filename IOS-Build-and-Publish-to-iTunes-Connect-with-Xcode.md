@@ -6,7 +6,7 @@
 If you are publish your game with Stencyl, you will get this error:<br/>
 ![upload_error](http://www.byrobingames.com/stencyl/batch/wiki/upload_error.png)
 
-1- Publish to "iOS" in Stencyl <br/>(Or you can use the xcode project thats already build when test on device with Stencyl, skip this step and step 2)<br/>
+1- Publish to "iOS" in Stencyl <br/>(Or you can use the xcode project thats already build when test on device with Stencyl, skip this step and step 2,3)<br/>
 ![Stencyl_Publish_IOS](http://www.byrobingames.com/stencyl/batch/wiki/Stencyl_Publish_IOS.png)<br/>
 
 2- Select Publish to AppStore<br/>
