@@ -18,6 +18,7 @@ If you are publish your game with Stencyl, you will get this error:<br/>
 
 5- Delete Build Haxe by clicking your right mouse button<br/>
 ![delete_hax](http://www.byrobingames.com/stencyl/batch/wiki/delete_hax.png)<br/>
+Or to run your game from xcode, run "haxelib setup /path/to/Stencyl/plaf/haxe/lib" from terminal.
 
 6- Go to: "Targets->**YOUR_GAME**->Capabilities"<br/>
 ![Capabilities](http://www.byrobingames.com/stencyl/batch/wiki/Capabilities.png)<br/>
